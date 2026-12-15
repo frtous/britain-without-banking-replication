@@ -1,0 +1,4 @@
+# everything here is written by run_all.py
+output/
+__pycache__/
+*.pyc

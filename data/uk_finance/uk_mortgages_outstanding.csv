@@ -1,0 +1,22 @@
+"# Number of mortgages outstanding at year end, UK, thousands, homeowner and buy-to-let, all lenders. UK Finance (formerly CML) via UK Housing Review: 2005-2010 from the 2017 edition Table 51, 2011-2024 from the 2026 edition Table 50 (whose columns headed 2005 and 2010 hold the 2010 and 2011 figures)"
+year,mortgages_000
+2005,11608
+2006,11746
+2007,11852
+2008,11667
+2009,11504
+2010,11478
+2011,11384
+2012,11284
+2013,11186
+2014,11146
+2015,11111
+2016,11064
+2017,10990
+2018,10931
+2019,10957
+2020,10963
+2021,10982
+2022,10933
+2023,10752
+2024,10618

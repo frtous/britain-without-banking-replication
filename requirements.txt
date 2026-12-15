@@ -1,0 +1,6 @@
+# Versions the package was last run with (Python 3.13.18). Other versions give the
+# same numbers; the figures may differ slightly in appearance.
+numpy==2.2.6
+openpyxl==3.1.5
+matplotlib==3.10.9
+pillow==13.0.0

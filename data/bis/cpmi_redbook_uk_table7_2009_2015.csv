@@ -1,0 +1,9 @@
+"# CPMI Red Book statistical update, United Kingdom, Table 7 (volume of transactions, millions). 2011-2015 from Figures for 2015 (CPMI Papers 155); 2009-2010 from Figures for 2013 (CPMI Papers 124)"
+year,credit_transfers_nonpaper,direct_debits,card_payments,debit_card_payments,cheques,atm_withdrawals
+2009,3055.0,3149.2,8185.0,6017.0,1282.0,2916.0
+2010,2975.0,3229.3,8807.0,6604.0,1113.0,2786.0
+2011,3222.0,3322.4,9901.0,7612.0,970.0,2874.0
+2012,3341.0,3416.7,10546.0,8155.0,848.0,2915.0
+2013,3540.0,3524.9,11608.0,9040.0,718.0,2899.0
+2014,3653.0,3672.0,13010.0,10227.0,644.0,2830.0
+2015,3808.0,3908.3,14601.0,11544.0,558.0,2797.0
